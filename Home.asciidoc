@@ -36,4 +36,4 @@ En el directorio *res* se incorpora la versión original de los datos ("diabetes
 El documento "Practica2.pdf" ofrece documentación detallada sobre la solución: contexto, descripción del conjunto de datos, representación gráfica, contenido, casos de estudio y agradecimientos.
 
 ## Autores 
-[Autores del proyecto.](https://github.com/pablo-rvs/insulinStudy/wiki/Autores)
+[Autores del proyecto](https://github.com/pablo-rvs/insulinStudy/wiki/Autores)
