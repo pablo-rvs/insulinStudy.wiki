@@ -29,7 +29,16 @@ La estructura de carpetas y ficheros dispone de los siguientes elementos:
 
 El presente estudio emplea el juego de datos *Diabetes Data Set*, disponible en *https://www.kaggle.com/mathchi/diabetes-data-set*. Se trata de un dataset de una fuente altamente contrastada (*National Institute of Diabetes and Digestive and Kidney Diseases*) y se ofrece información detallada sobre múltiples variables recogidas de las personas de estudio (número de embarazos, presión sanguínea distólica, doblez de piel, nivel de insulina, índice de masa corporal, valor de genealogía de diabetes, edad, diabetes diagnosticada). El conjunto de datos está centrado en un grupo de personas que comparten características comunes: mujeres nativas americanas Pima de al menos 21 años de edad.
 
-En el directorio *res/* se incorpora la versión original de los datos ("diabetes.csv"), así como la versión preprocesada ("diabetes.csv").
+En el directorio *res/* se incorpora la versión original de los datos ("diabetes.csv"), así como la versión preprocesada ("diabetes.csv"). El preprocesado de los datos ha consistido en:
+
+1. Búsqueda de datos faltantes.
+2. Detección de outliers.
+3. Imputación de datos faltantes. 
+4. Estudio de reducción de la dimensionalidad.
+
+La estructura de ambos ficheros es similar:
+* Formato CSV
+* Separador de campos: coma (,)
 
 ## Documentación
 
