@@ -31,6 +31,8 @@ El presente estudio emplea el dataset *Diabetes Data Set*, disponible en *https:
 
 En el directorio *res* se incorpora la versión original de los datos ("diabetes.csv"), así como la versión preprocesada ("diabetes.csv").
 
-# Documentación
+## Documentación
 
 El documento "Practica2.pdf" ofrece documentación detallada sobre la solución: contexto, descripción del conjunto de datos, representación gráfica, contenido, casos de estudio y agradecimientos.
+
+## Autores 
