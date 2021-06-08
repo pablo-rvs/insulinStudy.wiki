@@ -20,7 +20,7 @@ El proyecto está desarrollado como un informe dinámico en formado *R Markdown*
 La estructura de carpetas y ficheros dispone de los siguientes elementos:
 
 * **res (folder)**: contiene el juego de datos previo y posterior a su limpieza.
-* **src (folder)**: contiene el informe dinámico en formato *R Markdown* ("insulinStudy.Rmd") y la bibliografía del mismo ("bibliografia.bib") 
+* **src (folder)**: contiene el informe dinámico en formato *R Markdown* ("insulinStudy.Rmd") y la bibliografía del mismo ("bibliografia.bib").
 * **README.md**: fichero README con documentación básica.
 * **LICENSE (file)**: fichero que contiene la licencia de la solución.
 * **Practica2.pdf (file)**: Informe del caso de estudio.
