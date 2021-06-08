@@ -1,5 +1,11 @@
 # Estudio sobre la diabetes
 
+Se pretende realizar varios análisis que permitan conocer mejor la diabetes. Se plantean varias cuestiones que se abordarán en detalle en la sección de análisis:
+
+* Identificación de varios grupos de personas en base a los distintos parámetros de estudio.
+* Evaluación de de la asunción de que la genealogía de la diabetes en el diagnostico de la enfermedad para comprobar si es realmente un factor relevante.
+* Generación de un modelo que permita determinar la probabilidad de diagnóstico de la diabetes en base a unos parámetros de entrada.
+
 Este proyecto ha sido realizado en el contexto de la Práctica 2 de las asignatura "Tipología y Ciclo de Vida de los Datos" en el Máster de Ciencia de datos de la UOC.
 
 ## Dependencias y requerimientos previos
