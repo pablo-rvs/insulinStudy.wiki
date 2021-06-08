@@ -39,8 +39,9 @@ En el directorio *res/* se incorpora la versión original de los datos ("diabete
 La estructura de ambos ficheros es similar:
 * Formato CSV
 * Separador de campos: coma (,)
+* Contiene 768 observaciones de 9 variables
 
-## Documentación
+## Documentación detallada
 
 El documento "Practica2.pdf" ofrece documentación detallada sobre la solución: contexto, descripción del conjunto de datos, representación gráfica, contenido, casos de estudio y agradecimientos.
 
